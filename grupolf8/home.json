@@ -2,10 +2,10 @@
   "_pagina": "https://www.grupolf8.com.br/",
   "_palavra_chave": "fornecedor de perfumes no atacado (secundárias: distribuidora de perfumes, perfumes no atacado, atacado de perfumes, fornecedores de perfumes)",
   "title": "Fornecedor de Perfumes no Atacado | Grupo LF8: LAB8 e FLUY",
-  "meta": "Fornecedor de perfumes no atacado direto da fábrica: LAB8 e FLUY com preço visível, compra com CPF, mínimo de R$ 2.000 e despacho em até 3 dias úteis.",
+  "meta": "Fornecedor de perfumes no atacado: LAB8 e FLUY com preço visível, compra com CPF, pedido mínimo de R$ 2.000 e despacho em até 3 dias úteis.",
   "topo": {
     "h1": "Grupo LF8: Fornecedor de Perfumes no Atacado",
-    "subtitulo": "Somos fabricantes das marcas LAB8 e FLUY. Compre direto da fábrica, com preço de atacado visível no site e despacho em até 3 dias úteis.",
+    "subtitulo": "Somos fabricantes das marcas LAB8 e FLUY. Compre com preço de atacado visível no site e despacho em até 3 dias úteis.",
     "antes_de": [
       "[data-store=\"home-banner-categories\"]",
       "[data-store=\"home-products-featured\"]"
@@ -55,5 +55,6 @@
   "cta": {
     "titulo": "Compre perfumes no atacado com o Grupo LF8",
     "html": "<p><strong>📲 Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+quero+comprar+perfumes+no+atacado.\">(11) 91444-1880</a></strong>. Clique no ícone aqui na página e fale com a nossa equipe.</p>"
-  }
+  },
+  "_nao_usar": "catálogo de perfumes (doc 05); revendedor e seja revendedor (doc 01); perfumes para revenda direto da fábrica (doc 02); perfumes árabes no atacado (doc 03); kit para revenda (doc 04); termos de categoria (masculinos, femininos etc. + atacado)"
 }

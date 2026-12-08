@@ -1,0 +1,53 @@
+{
+  "_palavra_chave": "Linha Árabe LAB 8 no atacado (marca + linha + atacado)",
+  "_nao_usar": "lab8oficial (varejo): perfumes árabes, perfume árabe masculino/feminino, Linha Árabe e Coleção Árabe sem 'atacado'. Página nova do doc 03: perfumes árabes no atacado, perfume árabe atacado, perfume árabe para revenda, fornecedor ou distribuidora de perfumes árabes: são da página nova do doc 03 (/fornecedor-de-perfumes-arabes-atacado/), que o Robson vai criar. 'perfumes árabes' sozinho (5.400) é varejo de importado e não é alvo.",
+  "_serp": "'perfumes árabes atacado': Hilda, Naudia, Official /perfumes-arabes, Perfumaria Mell. 'perfumes árabes': Sephora, Lyon, The King of Parfums (varejo de importado).",
+  "title": "Linha Árabe LAB 8 no Atacado: Zafar, Vanilla e Al Zahabi",
+  "meta": "Linha Árabe LAB 8 no atacado: Zafar, Vanilla e Al Zahabi, de 100 ml, a R$ 106,80, com demonstrador de 20 ml. Compra com CPF e pedido mínimo de R$ 2.000.",
+  "topo": {
+    "h1": "Linha Árabe LAB 8 no Atacado",
+    "subtitulo": "Zafar, Vanilla e Al Zahabi, de 100 ml, a R$ 106,80 no atacado, com demonstrador de 20 ml.",
+    "antes_de": [
+      ".js-category-controls-prev",
+      ".js-category-controls",
+      "[data-store=\"category-grid\"]"
+    ]
+  },
+  "texto": {
+    "titulo": "A Linha Árabe LAB 8 no atacado",
+    "html": "<p>A <strong>Linha Árabe LAB 8</strong> reúne perfumes de estilo árabe da LAB 8, marca do Grupo LF8. São três fragrâncias de 100 ml, todas a <strong>R$ 106,80</strong> no atacado.</p><p>Não são perfumes importados: a LAB 8 é uma marca própria do grupo, que desenvolve e fabrica as fragrâncias.</p><h2>As fragrâncias da Linha Árabe</h2><ul><li><a href=\"https://www.grupolf8.com.br/produtos/zafar-100ml-linha-arabe-r3y40/\">Zafar</a>: oriental amadeirado masculino, com abertura de frutas secas, rosa damascena e especiarias;</li><li><a href=\"https://www.grupolf8.com.br/produtos/vanilla-100ml-linha-arabe-zyw4y/\">Vanilla</a>: oriental baunilha, com orquídea baunilha e jasmim na saída;</li><li><a href=\"https://www.grupolf8.com.br/produtos/al-zahabi-100ml-linha-arabe-wv1oa/\">Al Zahabi</a>: chipre amadeirado masculino, com amora, ládano e groselha preta.</li></ul><h2>Demonstradores</h2><p>Os três perfumes têm demonstrador de 20 ml, a R$ 30,00, como o <a href=\"https://www.grupolf8.com.br/produtos/demonstrador-lab-8-arabe-zafar-20-ml-hbqug/\">demonstrador do Zafar</a>. Assim o cliente sente a fragrância antes de comprar.</p><h2>Condições de compra</h2><ul><li><strong>Pedido mínimo de R$ 2.000,00</strong> no pedido todo, sem contar o frete. O valor soma qualquer produto do site, então dá para combinar esta linha com outras e com material de apoio.</li><li><strong>Compra com CPF ou CNPJ:</strong> não é preciso ter empresa.</li><li><strong>Preço de atacado visível</strong> em todos os produtos, sem cadastro prévio.</li><li><strong>Despacho em até 3 dias úteis</strong> após a confirmação do pagamento.</li></ul><p>Para completar o pedido, veja os <a href=\"https://www.grupolf8.com.br/perfumes-masculinos1/\">perfumes masculinos</a> e os <a href=\"https://www.grupolf8.com.br/perfumes-unissex/\">perfumes unissex</a>.</p>"
+  },
+  "faq": {
+    "titulo": "Perguntas frequentes sobre a Linha Árabe LAB 8 no atacado",
+    "itens": [
+      {
+        "p": "Quanto custa cada perfume da Linha Árabe no atacado?",
+        "r": "Zafar, Vanilla e Al Zahabi custam R$ 106,80 cada, com frasco de 100 ml."
+      },
+      {
+        "p": "Os perfumes árabes LAB 8 são importados?",
+        "r": "Não. São perfumes da LAB 8, marca própria do Grupo LF8, que desenvolve e fabrica as fragrâncias."
+      },
+      {
+        "p": "Quais perfumes da Linha Árabe são masculinos?",
+        "r": "Zafar e Al Zahabi são masculinos. O Vanilla, oriental baunilha, aparece também nas categorias de perfumes femininos e unissex."
+      },
+      {
+        "p": "Tem demonstrador dos perfumes árabes?",
+        "r": "Sim. Zafar, Vanilla e Al Zahabi têm demonstrador de 20 ml, a R$ 30,00 cada."
+      },
+      {
+        "p": "Qual o pedido mínimo para comprar no atacado?",
+        "r": "R$ 2.000,00 no pedido todo, sem contar o frete. Dá para combinar perfumes de linhas diferentes e material de apoio para chegar a esse valor."
+      }
+    ]
+  },
+  "cta": {
+    "titulo": "Inclua a Linha Árabe no seu pedido",
+    "html": "<p><strong>📲 Ficou com alguma dúvida? Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+quero+comprar+a+Linha+%C3%81rabe+LAB+8+no+atacado.\">(11) 91444-1880</a></strong>. Atendimento apenas por mensagem.</p>"
+  },
+  "_pagina": "https://www.grupolf8.com.br/linha-arabe/",
+  "ocultar": [
+    "[data-store=\"page-title\"]"
+  ]
+}

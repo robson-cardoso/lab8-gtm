@@ -1,0 +1,49 @@
+{
+  "_palavra_chave": "material de apoio para revenda de perfumes | secundárias: demonstrador de perfume para revenda, maleta de demonstração. 'fita olfativa' (2.400) fica com a página do produto.",
+  "_serp": "'material de apoio para revenda de perfumes': TKVIP, Império das Essências, grupolf8 em 3º, By New York, Nobbli.",
+  "title": "Material de Apoio para Revenda de Perfumes | Grupo LF8",
+  "meta": "Material de apoio para revenda de perfumes: demonstradores de 20 ml, fita olfativa, saquinho kraft, sacola para presente e maleta de demonstração.",
+  "topo": {
+    "h1": "Material de Apoio para Revenda de Perfumes",
+    "subtitulo": "Demonstradores, fitas olfativas, embalagens e maletas para apresentar e vender os perfumes LAB 8 e FLUY.",
+    "antes_de": [
+      ".js-category-controls-prev",
+      ".js-category-controls",
+      "[data-store=\"category-grid\"]"
+    ]
+  },
+  "texto": {
+    "titulo": "O que usar para vender mais perfumes",
+    "html": "<p>Quem revende perfume precisa deixar o cliente sentir a fragrância antes de comprar. O <strong>material de apoio</strong> do Grupo LF8 foi pensado para isso, e entra no mesmo pedido dos perfumes.</p><h2>Demonstrador de perfume para revenda</h2><p>Os demonstradores têm 20 ml e custam <strong>R$ 30,00</strong> cada. Há opções das linhas LAB 8, LAB 8 Niche, FLUY e da Linha Árabe, para o cliente testar o perfume na pele.</p><h2>Fita olfativa e embalagens</h2><ul><li><a href=\"https://www.grupolf8.com.br/produtos/fita-olfativa-unidade/\">Fita olfativa</a>: R$ 0,40 por unidade, para o cliente sentir a fragrância no papel;</li><li><a href=\"https://www.grupolf8.com.br/produtos/saquinho-kraft-personalizado/\">Saquinho kraft personalizado</a>: R$ 0,50, para entregar o perfume;</li><li><a href=\"https://www.grupolf8.com.br/produtos/sacola-para-presente-lab-8/\">Sacola para presente</a>: R$ 12,00, nas versões LAB 8 e FLUY.</li></ul><h2>Maleta de demonstração</h2><p>Para levar os demonstradores organizados, há a <a href=\"https://www.grupolf8.com.br/produtos/maleta-de-demonstracao/\">maleta de demonstração completa</a>, a R$ 667,00, e a <a href=\"https://www.grupolf8.com.br/produtos/maleta-de-demonstracao-avulsa-46621/\">maleta avulsa</a>, a R$ 180,00.</p><h2>Condições para comprar no atacado</h2><ul><li><strong>Pedido mínimo de R$ 2.000,00</strong> no pedido todo, sem contar o frete. O valor soma qualquer produto do site, então dá para combinar esta linha com outras e com material de apoio.</li><li><strong>Compra com CPF ou CNPJ:</strong> não é preciso ter empresa.</li><li><strong>Preço de atacado visível</strong> em todos os produtos, sem cadastro prévio.</li><li><strong>Despacho em até 3 dias úteis</strong> após a confirmação do pagamento.</li></ul>"
+  },
+  "faq": {
+    "titulo": "Perguntas frequentes sobre material de apoio",
+    "itens": [
+      {
+        "p": "Quanto custa o demonstrador de perfume?",
+        "r": "Cada demonstrador de 20 ml custa R$ 30,00."
+      },
+      {
+        "p": "O material de apoio conta para o pedido mínimo?",
+        "r": "Sim. O pedido mínimo de R$ 2.000,00 vale para o pedido todo, somando perfumes e material de apoio."
+      },
+      {
+        "p": "Quanto custa a fita olfativa?",
+        "r": "R$ 0,40 por unidade."
+      },
+      {
+        "p": "Preciso de CNPJ para comprar?",
+        "r": "Não. Você pode comprar com CPF. Se tiver CNPJ, também pode usar."
+      }
+    ]
+  },
+  "cta": {
+    "titulo": "Complete seu pedido com material de apoio",
+    "html": "<p><strong>📲 Ficou com alguma dúvida? Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+quero+comprar+material+de+apoio+para+revender+perfumes.\">(11) 91444-1880</a></strong>. Atendimento apenas por mensagem.</p>"
+  },
+  "_pagina": "https://www.grupolf8.com.br/materialdeapoio/",
+  "ocultar": [
+    "[data-store=\"page-title\"]"
+  ],
+  "_nao_usar": "fornecedor ou distribuidora de perfumes e perfumes no atacado sem qualificador (home); catálogo de perfumes (doc 05); revendedor e seja revendedor (doc 01); perfumes para revenda direto da fábrica (doc 02); kit para revenda (doc 04); perfumes árabes no atacado ou para revenda (doc 03); nome de cada perfume (página do produto). lab8oficial (varejo): perfumes masculinos, femininos, unissex e árabes sem 'atacado', famílias olfativas (perfume amadeirado, cítrico, aquático, doce, floral, frutado), ocasiões, perfume contratipo, linhas sem 'atacado' (Linha Niche, Linha Árabe, Linha Fluy, Linha Infantil, Assinaturas)"
+}
