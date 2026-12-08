@@ -1,0 +1,24 @@
+{
+  "_palavra_chave": "demonstrador allumer | secundária: demonstrador de perfume para revendedor (nunca 'para revenda': é proibida)",
+  "_serp": "'demonstrador de perfumes' genérico mostra estojos e mostruários vazios (Shopee, Mercado Livre). A intenção da página é a do revendedor LAB 8/FLUY que quer o tester do perfume.",
+  "_pagina": "https://www.grupolf8.com.br/produtos/demonstrador-lab-8-allumer-20-ml/",
+  "title": "Demonstrador Allumer LAB 8 20 ml | Grupo LF8",
+  "meta": "Demonstrador de 20 ml do Allumer (LAB 8) para o revendedor apresentar a fragrância ao cliente. R$ 30,00. Produto de demonstração, sem revenda.",
+  "topo": {
+    "h1": "Demonstrador Allumer LAB 8 20 ml"
+  },
+  "texto": {
+    "titulo": "Para que serve o demonstrador",
+    "html": "<p>O demonstrador do <a href=\"https://www.grupolf8.com.br/produtos/perfumes-masculinos-perfume-lab-8-allumer-100ml/\">Allumer</a> tem 20 ml e serve para o cliente sentir a fragrância antes de comprar o frasco de 100 ml. Ele custa <strong>R$ 30,00</strong> e é destinado apenas à demonstração: não pode ser revendido.</p><p><strong>Família olfativa do Allumer:</strong> Amadeirado Especiado.</p><p>O demonstrador entra no mesmo pedido dos perfumes e soma para o pedido mínimo de R$ 2.000,00. Para ter os demonstradores de toda a linha de uma vez, veja a <a href=\"https://www.grupolf8.com.br/produtos/maleta-de-demonstracao/\">maleta de demonstração completa</a>, com 49 demonstradores de 20 ml e 60 fitas olfativas, ou os outros itens de <a href=\"https://www.grupolf8.com.br/materialdeapoio/\">material de apoio</a>.</p>",
+    "recolher": false,
+    "antes_de": [
+      "[data-store=\"related-products\"]",
+      "footer[data-store=\"footer\"]"
+    ]
+  },
+  "cta": {
+    "titulo": "Monte seu pedido com demonstradores",
+    "html": "<p><strong>📲 Ficou com alguma dúvida? Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+quero+comprar+demonstradores+para+a+minha+revenda.\">(11) 91444-1880</a></strong>. Atendimento apenas por mensagem.</p>"
+  },
+  "_nao_usar": "demonstrador 'para revenda' (é proibida a revenda); o nome do perfume sozinho ou com 'lab 8' / 'fluy' sem 'atacado' (varejo do lab8oficial e do fluyoficial); 'inspirado em', 'contratipo de' e qualquer marca de referência; família olfativa em título (H1/H2); perfumes no atacado e fornecedor sem o nome do produto (home); catálogo de perfumes (doc 05); seja revendedor (doc 01); direto da fábrica (doc 02); perfumes árabes no atacado (doc 03); kit para revenda (doc 04)"
+}

@@ -1,0 +1,42 @@
+{
+  "_uso": "Modelo para produtos sem JSON próprio. {nome} vira o nome do produto da página.",
+  "title": "{nome} no Atacado | Grupo LF8",
+  "meta": "Compre {nome} no atacado com o Grupo LF8. Preço visível no site, compra com CPF ou CNPJ e pedido mínimo de R$ 2.000 no total.",
+  "topo": {
+    "h1": "{nome} no Atacado"
+  },
+  "blocos": [
+    {
+      "html": "<p><strong>Comprando no atacado</strong></p><ul><li>Pedido mínimo de R$ 2.000,00 no total, combinando qualquer produto do site.</li><li>Compra com CPF ou CNPJ e nota fiscal em todos os pedidos.</li><li>Despacho em até 3 dias úteis após a confirmação do pagamento.</li></ul>",
+      "estilo": "quadro",
+      "depois_de": [
+        "[data-nubesdk-slot=\"after_product_detail_add_to_cart\"]",
+        "[data-store=\"product-buy-button\"]"
+      ]
+    }
+  ],
+  "faq": {
+    "titulo": "Perguntas frequentes sobre comprar no atacado",
+    "itens": [
+      {
+        "p": "Qual o pedido mínimo?",
+        "r": "R$ 2.000,00 no pedido todo, sem contar o frete. O valor soma qualquer produto do site."
+      },
+      {
+        "p": "Preciso de CNPJ para comprar no atacado?",
+        "r": "Não. Você pode comprar com CPF. Se tiver CNPJ, também pode usar."
+      },
+      {
+        "p": "O Grupo LF8 tem loja física?",
+        "r": "Não. As vendas são feitas pelo site, e o atendimento é apenas por mensagem no WhatsApp."
+      }
+    ]
+  },
+  "posicao": {
+    "antes_de": [
+      "[data-store=\"related-products\"]",
+      "footer[data-store=\"footer\"]"
+    ]
+  },
+  "_nao_usar": "o nome do perfume sozinho ou com 'lab 8' / 'fluy' sem 'atacado' (varejo do lab8oficial e do fluyoficial); 'inspirado em', 'contratipo de' e qualquer marca de referência; família olfativa em título (H1/H2); perfumes no atacado e fornecedor sem o nome do produto (home); catálogo de perfumes (doc 05); seja revendedor (doc 01); direto da fábrica (doc 02); perfumes árabes no atacado (doc 03); kit para revenda (doc 04)"
+}

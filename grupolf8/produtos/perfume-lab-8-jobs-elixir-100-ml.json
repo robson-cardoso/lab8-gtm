@@ -1,0 +1,62 @@
+{
+  "_palavra_chave": "jobs elixir atacado | secundárias: jobs elixir para revenda, jobs elixir lab 8 no atacado",
+  "_serp": "Nome sozinho: lab8oficial, Fragrantica, Mercado Livre, Amazon, Shopee (varejo). Autocomplete: 'é inspirado em qual perfume', 'fragrantica', 'é bom', 'notas'. '[nome] lab 8 atacado': lab8oficial + home do grupolf8; PAA 'Como revender LAB 8?', 'Onde comprar...?'. Trust: PAA 'A Lab 8 tem loja física?', 'A Lab 8 é confiável?' (08/12/2026).",
+  "_pagina": "https://www.grupolf8.com.br/produtos/perfume-lab-8-jobs-elixir-100-ml/",
+  "title": "Jobs Elixir LAB 8 100 ml no Atacado | Grupo LF8",
+  "meta": "Jobs Elixir LAB 8 no atacado por R$ 84,00 a unidade, frasco de 100 ml. Pedido mínimo de R$ 2.000 no total, com CPF ou CNPJ.",
+  "topo": {
+    "h1": "Jobs Elixir LAB 8 100 ml no Atacado"
+  },
+  "blocos": [
+    {
+      "html": "<p><strong>Preço de atacado: R$ 84,00 por unidade</strong></p><ul><li>Pedido mínimo de R$ 2.000,00 no total, combinando qualquer produto do site.</li><li>Compra com CPF ou CNPJ e nota fiscal em todos os pedidos.</li><li>Despacho em até 3 dias úteis após a confirmação do pagamento.</li><li><a href=\"https://www.grupolf8.com.br/produtos/demonstrador-lab-8-jobs-elixir-20-ml/\">Demonstrador de 20 ml</a>: R$ 30,00, para o cliente sentir a fragrância.</li></ul>",
+      "estilo": "quadro",
+      "depois_de": [
+        "[data-nubesdk-slot=\"after_product_detail_add_to_cart\"]",
+        "[data-store=\"product-buy-button\"]"
+      ]
+    }
+  ],
+  "texto": {
+    "titulo": "Jobs Elixir para revenda",
+    "html": "<p>O <strong>Jobs Elixir</strong> é um perfume da linha LAB 8 em frasco de 100 ml, masculino. No atacado do Grupo LF8, cada unidade custa <strong>R$ 84,00</strong>, com o preço visível no site, sem cadastro prévio.</p><h2>Ficha olfativa do Jobs Elixir</h2><ul><li><strong>Família olfativa:</strong> Amadeirado Âmbar Especiado;</li><li><strong>Notas de saída:</strong> Olíbano e Cardamomo;</li><li><strong>Notas de coração:</strong> Patchouli e Vetiver;</li><li><strong>Notas de fundo:</strong> Ládano e Cedro;</li><li><strong>Frasco:</strong> 100 ml;</li><li><strong>ANVISA:</strong> n.º 25351.087528/2026-73.</li></ul><p>A família olfativa e as notas ajudam a indicar o perfume ao cliente certo, que já gosta desse estilo de fragrância.</p><h2>Como incluir o Jobs Elixir no seu pedido</h2><ul><li><strong>Pedido mínimo de R$ 2.000,00</strong> no pedido todo, sem contar o frete. O valor soma qualquer produto do site. Dá para combinar o Jobs Elixir com outros <a href=\"https://www.grupolf8.com.br/perfumes-masculinos1/\">perfumes masculinos no atacado</a>.</li><li><strong>Demonstrador:</strong> para o cliente sentir a fragrância antes de comprar, há o <a href=\"https://www.grupolf8.com.br/produtos/demonstrador-lab-8-jobs-elixir-20-ml/\">demonstrador de 20 ml do Jobs Elixir</a>, a R$ 30,00. Ele é destinado só à demonstração e não pode ser revendido.</li><li><strong>Maleta de demonstração:</strong> a <a href=\"https://www.grupolf8.com.br/produtos/maleta-de-demonstracao/\">maleta completa</a> reúne os demonstradores de 20 ml de toda a linha de perfumes e 60 fitas olfativas.</li><li><strong>Compra com CPF ou CNPJ</strong>, com nota fiscal, e despacho em até 3 dias úteis após a confirmação do pagamento.</li></ul>",
+    "antes_de": [
+      "[data-store=\"related-products\"]",
+      "footer[data-store=\"footer\"]"
+    ]
+  },
+  "faq": {
+    "titulo": "Perguntas frequentes sobre o Jobs Elixir no atacado",
+    "itens": [
+      {
+        "p": "Qual o preço do Jobs Elixir no atacado?",
+        "r": "R$ 84,00 por unidade, em frasco de 100 ml. O preço de atacado aparece no site sem cadastro prévio."
+      },
+      {
+        "p": "Qual o pedido mínimo para comprar o Jobs Elixir?",
+        "r": "R$ 2.000,00 no pedido todo, sem contar o frete. O valor soma qualquer produto do site, então dá para combinar o Jobs Elixir com outros perfumes e com material de apoio."
+      },
+      {
+        "p": "Existe demonstrador do Jobs Elixir?",
+        "r": "Sim. O demonstrador tem 20 ml e custa R$ 30,00. Ele é destinado à demonstração para o cliente e não pode ser revendido."
+      },
+      {
+        "p": "Qual o número do Jobs Elixir na ANVISA?",
+        "r": "O número informado na página do produto é 25351.087528/2026-73."
+      },
+      {
+        "p": "Preciso de CNPJ para comprar no atacado?",
+        "r": "Não. Você pode comprar com CPF. Se tiver CNPJ, também pode usar."
+      },
+      {
+        "p": "O Grupo LF8 tem loja física?",
+        "r": "Não. As vendas são feitas pelo site, e o atendimento é apenas por mensagem no WhatsApp."
+      }
+    ]
+  },
+  "cta": {
+    "titulo": "Compre o Jobs Elixir no atacado",
+    "html": "<p><strong>📲 Ficou com alguma dúvida? Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+quero+comprar+o+Jobs+Elixir+no+atacado.\">(11) 91444-1880</a></strong>. Atendimento apenas por mensagem.</p>"
+  },
+  "_nao_usar": "o nome do perfume sozinho ou com 'lab 8' / 'fluy' sem 'atacado' (varejo do lab8oficial e do fluyoficial); 'inspirado em', 'contratipo de' e qualquer marca de referência; família olfativa em título (H1/H2); perfumes no atacado e fornecedor sem o nome do produto (home); catálogo de perfumes (doc 05); seja revendedor (doc 01); direto da fábrica (doc 02); perfumes árabes no atacado (doc 03); kit para revenda (doc 04)"
+}
