@@ -1,24 +1,42 @@
 {
   "_palavra_chave": "sacola para presente de perfume LAB 8 | secundária: sacola para perfume",
-  "_serp": "'sacola para presente perfume' sem variações no autocomplete; termo de cauda longa.",
+  "_fonte": "Fatos de https://www.grupolf8.com.br/produtos/sacola-para-presente-lab-8/ (fontes/fatos.json, 2026-12-08).",
+  "_pagina": "https://www.grupolf8.com.br/produtos/sacola-para-presente-lab-8/",
   "title": "Sacola para Presente de Perfume LAB 8 | Grupo LF8",
   "meta": "Sacola para presente LAB 8 com fita central para laço. Comporta até 3 perfumes, mede 21,5 x 15 x 8 cm e custa R$ 12,00.",
-  "topo": {
-    "h1": "Sacola para Presente de Perfume LAB 8"
-  },
   "texto": {
+    "titulo": "Como é a sacola para presente",
+    "html": "<p>A <strong>sacola para presente LAB 8</strong> custa <strong>R$ 12,00</strong>, comporta até 3 perfumes e tem uma fita central para um laço.</p><ul><li>altura: 21,5 cm;</li><li>largura: 15 cm;</li><li>profundidade: 8 cm.</li></ul><h2>Outras embalagens</h2><ul><li><a href=\"https://www.grupolf8.com.br/produtos/sacola-para-presente-fluy/\">Sacola para presente FLUY</a>: R$ 12,00, comporta até 3 perfumes e tem fita central para laço.</li><li><a href=\"https://www.grupolf8.com.br/produtos/saquinho-kraft-personalizado/\">Saquinho kraft personalizado</a>: R$ 0,50, de papel kraft, cabe 1 perfume.</li></ul><p>Veja os <a href=\"https://www.grupolf8.com.br/niche/\">perfumes LAB 8 Niche no atacado</a> e todos os itens em <a href=\"https://www.grupolf8.com.br/materialdeapoio/\">material de apoio</a>.</p>",
+    "recolher": false,
     "antes_de": [
       "[data-store=\"related-products\"]",
       "footer[data-store=\"footer\"]"
-    ],
-    "titulo": "Como é a sacola para presente",
-    "recolher": false,
-    "html": "<p>A <strong>sacola para presente LAB 8</strong> custa <strong>R$ 12,00</strong>, comporta até 3 perfumes e tem uma fita central para fazer um laço.</p><ul><li>altura: 21,5 cm;</li><li>largura: 15 cm;</li><li>profundidade: 8 cm.</li></ul><p>Para perfumes FLUY, há a <a href=\"https://www.grupolf8.com.br/produtos/sacola-para-presente-fluy/\">sacola para presente FLUY</a>. Para entregas do dia a dia, o <a href=\"https://www.grupolf8.com.br/produtos/saquinho-kraft-personalizado/\">saquinho kraft</a> custa R$ 0,50.</p><h2>Condições para comprar</h2><ul><li><strong>Pedido mínimo de R$ 2.000,00</strong> no pedido todo, sem contar o frete. O material de apoio soma para esse valor junto com os perfumes.</li><li><strong>Compra com CPF ou CNPJ</strong> e nota fiscal em todos os pedidos.</li><li><strong>Despacho em até 3 dias úteis</strong> após a confirmação do pagamento.</li></ul>"
+    ]
+  },
+  "faq": {
+    "titulo": "Perguntas frequentes",
+    "itens": [
+      {
+        "p": "Quantos perfumes cabem na sacola?",
+        "r": "Até 3 perfumes."
+      },
+      {
+        "p": "Quais as medidas da sacola?",
+        "r": "21,5 cm de altura, 15 cm de largura e 8 cm de profundidade."
+      },
+      {
+        "p": "Qual o pedido mínimo no atacado?",
+        "r": "O valor mínimo de compra é de R$ 2.000,00, sem considerar o custo de frete."
+      },
+      {
+        "p": "Preciso de CNPJ para comprar no atacado?",
+        "r": "Não. Você pode comprar com CPF ou com CNPJ."
+      }
+    ]
   },
   "cta": {
     "titulo": "Compre no atacado com o Grupo LF8",
-    "html": "<p><strong>📲 Ficou com alguma dúvida? Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+tenho+uma+d%C3%BAvida+sobre+a+sacola+para+presente.\">(11) 91444-1880</a></strong>. Atendimento apenas por mensagem.</p>"
+    "html": "<p><strong>📲 Ficou com alguma dúvida? Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+tenho+uma+d%C3%BAvida+sobre+a+sacola+para+presente+LAB+8.\">(11) 91444-1880</a></strong>. Atendimento apenas por mensagem, sem ligações.</p>"
   },
-  "_pagina": "https://www.grupolf8.com.br/produtos/sacola-para-presente-lab-8/",
   "_nao_usar": "o nome do perfume sozinho ou com 'lab 8' / 'fluy' sem 'atacado' (varejo do lab8oficial e do fluyoficial); 'inspirado em', 'contratipo de' e qualquer marca de referência; família olfativa em título (H1/H2); perfumes no atacado e fornecedor sem o nome do produto (home); catálogo de perfumes (doc 05); seja revendedor (doc 01); direto da fábrica (doc 02); perfumes árabes no atacado (doc 03); kit para revenda (doc 04)"
 }

@@ -1,25 +1,12 @@
 {
   "_palavra_chave": "solène atacado | secundárias: solène para revenda, solène lab 8 no atacado",
-  "_serp": "Nome sozinho: lab8oficial, Fragrantica, Mercado Livre, Amazon, Shopee (varejo). Autocomplete: 'é inspirado em qual perfume', 'fragrantica', 'é bom', 'notas'. '[nome] lab 8 atacado': lab8oficial + home do grupolf8; PAA 'Como revender LAB 8?', 'Onde comprar...?'. Trust: PAA 'A Lab 8 tem loja física?', 'A Lab 8 é confiável?' (08/12/2026).",
+  "_fonte": "Fatos de https://www.grupolf8.com.br/produtos/solene-100-ml/ e das páginas institucionais (fontes/fatos.json, 2026-12-08).",
   "_pagina": "https://www.grupolf8.com.br/produtos/solene-100-ml/",
   "title": "Solène LAB 8 100 ml no Atacado | Grupo LF8",
-  "meta": "Solène LAB 8 no atacado por R$ 90,00 a unidade, frasco de 100 ml. Oriental Fougère, feminino. Pedido mínimo de R$ 2.000 no total, com CPF ou CNPJ.",
-  "topo": {
-    "h1": "Solène LAB 8 100 ml no Atacado"
-  },
-  "blocos": [
-    {
-      "html": "<p><strong>Preço de atacado: R$ 90,00 por unidade</strong></p><ul><li>Pedido mínimo de R$ 2.000,00 no total, combinando qualquer produto do site.</li><li>Compra com CPF ou CNPJ e nota fiscal em todos os pedidos.</li><li>Despacho em até 3 dias úteis após a confirmação do pagamento.</li><li><a href=\"https://www.grupolf8.com.br/produtos/demonstrador-lab-8-solene-20-ml-1imqj/\">Demonstrador de 20 ml</a>: R$ 30,00, para o cliente sentir a fragrância.</li></ul>",
-      "estilo": "quadro",
-      "depois_de": [
-        "[data-nubesdk-slot=\"after_product_detail_add_to_cart\"]",
-        "[data-store=\"product-buy-button\"]"
-      ]
-    }
-  ],
+  "meta": "Solène LAB 8 no atacado: R$ 90,00 a unidade, frasco de 100 ml. Oriental Fougère (Feminino). Pedido mínimo de R$ 2.000,00, sem frete.",
   "texto": {
     "titulo": "Solène para revenda",
-    "html": "<p>O <strong>Solène</strong> é um perfume da linha LAB 8 em frasco de 100 ml, feminino. No atacado do Grupo LF8, cada unidade custa <strong>R$ 90,00</strong>, com o preço visível no site, sem cadastro prévio.</p><h2>Ficha olfativa do Solène</h2><ul><li><strong>Família olfativa:</strong> Oriental Fougère;</li><li><strong>Notas de saída:</strong> Lavanda, Mandarina e Bergamota;</li><li><strong>Notas de coração:</strong> Flor de Laranjeira Tunisiana, Jasmim Sambac e Orquídea;</li><li><strong>Notas de fundo:</strong> Baunilha, Fava Tonka, Âmbar e Vetiver;</li><li><strong>Frasco:</strong> 100 ml;</li><li><strong>ANVISA:</strong> n.º 25351.119595/2026-64.</li></ul><p>A família olfativa e as notas ajudam a indicar o perfume ao cliente certo, que já gosta desse estilo de fragrância.</p><h2>Como incluir o Solène no seu pedido</h2><ul><li><strong>Pedido mínimo de R$ 2.000,00</strong> no pedido todo, sem contar o frete. O valor soma qualquer produto do site. Dá para combinar o Solène com outros <a href=\"https://www.grupolf8.com.br/perfumes-femininos/\">perfumes femininos no atacado</a>.</li><li><strong>Demonstrador:</strong> para o cliente sentir a fragrância antes de comprar, há o <a href=\"https://www.grupolf8.com.br/produtos/demonstrador-lab-8-solene-20-ml-1imqj/\">demonstrador de 20 ml do Solène</a>, a R$ 30,00. Ele é destinado só à demonstração e não pode ser revendido.</li><li><strong>Maleta de demonstração:</strong> a <a href=\"https://www.grupolf8.com.br/produtos/maleta-de-demonstracao/\">maleta completa</a> reúne os demonstradores de 20 ml de toda a linha de perfumes e 60 fitas olfativas.</li><li><strong>Compra com CPF ou CNPJ</strong>, com nota fiscal, e despacho em até 3 dias úteis após a confirmação do pagamento.</li></ul>",
+    "html": "<p>O <strong>Solène</strong> é um perfume da linha LAB 8 em frasco de 100 ml. No atacado do Grupo LF8, a unidade custa <strong>R$ 90,00</strong>.</p><h2>Ficha olfativa do Solène</h2><ul><li><strong>Classificação olfativa:</strong> Oriental Fougère (Feminino);</li><li><strong>Notas de topo:</strong> Lavanda, Mandarina e Bergamota;</li><li><strong>Notas de coração:</strong> Flor de Laranjeira Tunisiana, Jasmim Sambac e Orquídea;</li><li><strong>Notas de fundo:</strong> Baunilha, Fava Tonka, Âmbar e Vetiver;</li><li><strong>Frasco:</strong> 100 ml;</li><li><strong>ANVISA:</strong> n.º 25351.119595/2026-64.</li></ul><p>No site, o Solène aparece em <a href=\"https://www.grupolf8.com.br/perfumes-femininos/\">perfumes femininos no atacado</a>.</p><h2>Outros perfumes da LAB 8 no atacado</h2><ul><li><a href=\"https://www.grupolf8.com.br/produtos/enigma-perfeito-100-ml/\">Enigma Perfeito</a>: Oriental Floral (Feminino), R$ 84,00.</li><li><a href=\"https://www.grupolf8.com.br/produtos/perfumes-femininos-100ml-madame-belle/\">Madame & Belle</a>: Oriental Amadeirada (Feminino), R$ 84,00.</li><li><a href=\"https://www.grupolf8.com.br/produtos/perfumes-femininos-perfume-lab-8-angeline-100ml/\">Angeline</a>: Âmbar Baunilha (Feminino), R$ 84,00.</li><li><a href=\"https://www.grupolf8.com.br/produtos/perfumes-femininos-100ml-perfume-diamant-lab-8-100ml/\">Diamant</a>: Floral Sofisticado (Feminino), R$ 84,00.</li><li><a href=\"https://www.grupolf8.com.br/produtos/perfumes-femininos-perfume-lab-8-dolce-blue-100ml/\">Dolce Blue</a>: Cítrico Frutado (Feminino / Unissex), R$ 84,00.</li><li><a href=\"https://www.grupolf8.com.br/produtos/perfumes-femininos-100ml-perfume-la-vitta-e-bella/\">La Vita</a>: Floral Frutado (Feminino), R$ 84,00.</li></ul><h2>Material de apoio para apresentar o Solène</h2><ul><li><a href=\"https://www.grupolf8.com.br/produtos/demonstrador-lab-8-solene-20-ml-1imqj/\">Demonstrador de 20 ml do Solène</a>, a R$ 30,00. Produto destinado a demonstração, proibido a revenda.</li><li><a href=\"https://www.grupolf8.com.br/produtos/maleta-de-demonstracao/\">Maleta de demonstração completa</a>, a R$ 667,00: 49 demonstradores de 20 ml (toda a linha de perfumes) e 60 fitas olfativas.</li><li><a href=\"https://www.grupolf8.com.br/produtos/fita-olfativa-unidade/\">Fita olfativa</a>: R$ 0,40 a unidade.</li><li><a href=\"https://www.grupolf8.com.br/produtos/sacola-para-presente-lab-8/\">Sacola para presente LAB 8</a>: R$ 12,00, comporta até 3 perfumes e tem fita central para laço.</li></ul><p>Veja todos os itens em <a href=\"https://www.grupolf8.com.br/materialdeapoio/\">material de apoio</a> e o passo a passo para comprar em <a href=\"https://www.grupolf8.com.br/como-comprar/\">Como Comprar</a>.</p>",
     "antes_de": [
       "[data-store=\"related-products\"]",
       "footer[data-store=\"footer\"]"
@@ -30,33 +17,41 @@
     "itens": [
       {
         "p": "Qual o preço do Solène no atacado?",
-        "r": "R$ 90,00 por unidade, em frasco de 100 ml. O preço de atacado aparece no site sem cadastro prévio."
+        "r": "R$ 90,00 por unidade, em frasco de 100 ml."
       },
       {
-        "p": "Qual o pedido mínimo para comprar o Solène?",
-        "r": "R$ 2.000,00 no pedido todo, sem contar o frete. O valor soma qualquer produto do site, então dá para combinar o Solène com outros perfumes e com material de apoio."
+        "p": "Qual o pedido mínimo no atacado?",
+        "r": "O valor mínimo de compra é de R$ 2.000,00, sem considerar o custo de frete."
       },
       {
         "p": "Existe demonstrador do Solène?",
-        "r": "Sim. O demonstrador tem 20 ml e custa R$ 30,00. Ele é destinado à demonstração para o cliente e não pode ser revendido."
+        "r": "Sim. O demonstrador do Solène tem 20 ml e custa R$ 30,00. Produto destinado a demonstração, proibido a revenda."
       },
       {
         "p": "Qual o número do Solène na ANVISA?",
         "r": "O número informado na página do produto é 25351.119595/2026-64."
       },
       {
+        "p": "Qual o prazo de despacho?",
+        "r": "O pedido é embalado e despachado em até 3 dias úteis após a confirmação do pagamento (de 5 a 7 dias úteis em períodos de alta demanda, como Black Friday e Natal). Depois disso, conta o prazo do frete escolhido no carrinho."
+      },
+      {
         "p": "Preciso de CNPJ para comprar no atacado?",
-        "r": "Não. Você pode comprar com CPF. Se tiver CNPJ, também pode usar."
+        "r": "Não. Você pode comprar com CPF ou com CNPJ."
+      },
+      {
+        "p": "O Grupo LF8 faz troca de perfumes?",
+        "r": "Só em caso de defeito na válvula. A loja não efetua trocas de perfumes, a não ser que o perfume esteja com defeito na válvula."
       },
       {
         "p": "O Grupo LF8 tem loja física?",
-        "r": "Não. As vendas são feitas pelo site, e o atendimento é apenas por mensagem no WhatsApp."
+        "r": "Não. O Grupo LF8 não tem lojas físicas, e o atendimento é apenas por mensagem de WhatsApp, sem ligações."
       }
     ]
   },
   "cta": {
     "titulo": "Compre o Solène no atacado",
-    "html": "<p><strong>📲 Ficou com alguma dúvida? Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+quero+comprar+o+Sol%C3%A8ne+no+atacado.\">(11) 91444-1880</a></strong>. Atendimento apenas por mensagem.</p>"
+    "html": "<p><strong>📲 Ficou com alguma dúvida? Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+quero+comprar+o+Sol%C3%A8ne+no+atacado.\">(11) 91444-1880</a></strong>. Atendimento apenas por mensagem, sem ligações.</p>"
   },
   "_nao_usar": "o nome do perfume sozinho ou com 'lab 8' / 'fluy' sem 'atacado' (varejo do lab8oficial e do fluyoficial); 'inspirado em', 'contratipo de' e qualquer marca de referência; família olfativa em título (H1/H2); perfumes no atacado e fornecedor sem o nome do produto (home); catálogo de perfumes (doc 05); seja revendedor (doc 01); direto da fábrica (doc 02); perfumes árabes no atacado (doc 03); kit para revenda (doc 04)"
 }

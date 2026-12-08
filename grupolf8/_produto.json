@@ -1,34 +1,29 @@
 {
-  "_uso": "Modelo para produtos sem JSON próprio. {nome} vira o nome do produto da página.",
+  "_uso": "Modelo para produtos sem JSON próprio. {nome} vira o nome do produto da página. Só frases que estão no site.",
   "title": "{nome} no Atacado | Grupo LF8",
-  "meta": "Compre {nome} no atacado com o Grupo LF8. Preço visível no site, compra com CPF ou CNPJ e pedido mínimo de R$ 2.000 no total.",
-  "topo": {
-    "h1": "{nome} no Atacado"
-  },
-  "blocos": [
-    {
-      "html": "<p><strong>Comprando no atacado</strong></p><ul><li>Pedido mínimo de R$ 2.000,00 no total, combinando qualquer produto do site.</li><li>Compra com CPF ou CNPJ e nota fiscal em todos os pedidos.</li><li>Despacho em até 3 dias úteis após a confirmação do pagamento.</li></ul>",
-      "estilo": "quadro",
-      "depois_de": [
-        "[data-nubesdk-slot=\"after_product_detail_add_to_cart\"]",
-        "[data-store=\"product-buy-button\"]"
-      ]
-    }
-  ],
+  "meta": "{nome} no atacado com o Grupo LF8. Pedido mínimo de R$ 2.000,00, sem frete, e despacho em até 3 dias úteis após a confirmação do pagamento.",
   "faq": {
     "titulo": "Perguntas frequentes sobre comprar no atacado",
     "itens": [
       {
-        "p": "Qual o pedido mínimo?",
-        "r": "R$ 2.000,00 no pedido todo, sem contar o frete. O valor soma qualquer produto do site."
+        "p": "Qual o pedido mínimo no atacado?",
+        "r": "O valor mínimo de compra é de R$ 2.000,00, sem considerar o custo de frete."
+      },
+      {
+        "p": "Qual o prazo de despacho?",
+        "r": "O pedido é embalado e despachado em até 3 dias úteis após a confirmação do pagamento (de 5 a 7 dias úteis em períodos de alta demanda, como Black Friday e Natal). Depois disso, conta o prazo do frete escolhido no carrinho."
       },
       {
         "p": "Preciso de CNPJ para comprar no atacado?",
-        "r": "Não. Você pode comprar com CPF. Se tiver CNPJ, também pode usar."
+        "r": "Não. Você pode comprar com CPF ou com CNPJ."
+      },
+      {
+        "p": "O Grupo LF8 faz troca de perfumes?",
+        "r": "Só em caso de defeito na válvula. A loja não efetua trocas de perfumes, a não ser que o perfume esteja com defeito na válvula."
       },
       {
         "p": "O Grupo LF8 tem loja física?",
-        "r": "Não. As vendas são feitas pelo site, e o atendimento é apenas por mensagem no WhatsApp."
+        "r": "Não. O Grupo LF8 não tem lojas físicas, e o atendimento é apenas por mensagem de WhatsApp, sem ligações."
       }
     ]
   },

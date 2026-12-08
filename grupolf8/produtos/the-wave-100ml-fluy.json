@@ -1,25 +1,12 @@
 {
   "_palavra_chave": "the wave atacado | secundárias: the wave para revenda, the wave fluy no atacado",
-  "_serp": "Nome sozinho: lab8oficial, Fragrantica, Mercado Livre, Amazon, Shopee (varejo). Autocomplete: 'é inspirado em qual perfume', 'fragrantica', 'é bom', 'notas'. '[nome] lab 8 atacado': lab8oficial + home do grupolf8; PAA 'Como revender LAB 8?', 'Onde comprar...?'. Trust: PAA 'A Lab 8 tem loja física?', 'A Lab 8 é confiável?' (08/12/2026).",
+  "_fonte": "Fatos de https://www.grupolf8.com.br/produtos/the-wave-100ml-fluy/ e das páginas institucionais (fontes/fatos.json, 2026-12-08).",
   "_pagina": "https://www.grupolf8.com.br/produtos/the-wave-100ml-fluy/",
   "title": "The Wave FLUY 100 ml no Atacado | Grupo LF8",
-  "meta": "The Wave FLUY no atacado por R$ 126,80 a unidade, frasco de 100 ml. Aquático Amadeirado, masculino. Pedido mínimo de R$ 2.000 no total, com CPF ou CNPJ.",
-  "topo": {
-    "h1": "The Wave FLUY 100 ml no Atacado"
-  },
-  "blocos": [
-    {
-      "html": "<p><strong>Preço de atacado: R$ 126,80 por unidade</strong></p><ul><li>Pedido mínimo de R$ 2.000,00 no total, combinando qualquer produto do site.</li><li>Compra com CPF ou CNPJ e nota fiscal em todos os pedidos.</li><li>Despacho em até 3 dias úteis após a confirmação do pagamento.</li><li><a href=\"https://www.grupolf8.com.br/produtos/demonstrador-fluy-the-wave-20-ml/\">Demonstrador de 20 ml</a>: R$ 30,00, para o cliente sentir a fragrância.</li></ul>",
-      "estilo": "quadro",
-      "depois_de": [
-        "[data-nubesdk-slot=\"after_product_detail_add_to_cart\"]",
-        "[data-store=\"product-buy-button\"]"
-      ]
-    }
-  ],
+  "meta": "The Wave FLUY no atacado: R$ 126,80 a unidade, frasco de 100 ml. Aquático Amadeirado. Pedido mínimo de R$ 2.000,00, sem frete.",
   "texto": {
     "titulo": "The Wave para revenda",
-    "html": "<p>O <strong>The Wave</strong> é um perfume da <a href=\"https://www.grupolf8.com.br/perfumes-fluy/\">FLUY</a> em frasco de 100 ml, masculino. No atacado do Grupo LF8, cada unidade custa <strong>R$ 126,80</strong>, com o preço visível no site, sem cadastro prévio.</p><h2>Ficha olfativa do The Wave</h2><ul><li><strong>Família olfativa:</strong> Aquático Amadeirado;</li><li><strong>Notas de saída:</strong> Limão Siciliano, Mandarina, Sal Marinho e Gengibre;</li><li><strong>Notas de coração:</strong> Menta Spicata e Algas Marinhas;</li><li><strong>Notas de fundo:</strong> Cedro, Âmbar, Musgo e Vetiver;</li><li><strong>Frasco:</strong> 100 ml.</li></ul><p>A família olfativa e as notas ajudam a indicar o perfume ao cliente certo, que já gosta desse estilo de fragrância.</p><h2>Como incluir o The Wave no seu pedido</h2><ul><li><strong>Pedido mínimo de R$ 2.000,00</strong> no pedido todo, sem contar o frete. O valor soma qualquer produto do site. Dá para combinar o The Wave com outros perfumes da <a href=\"https://www.grupolf8.com.br/perfumes-fluy/\">FLUY</a>.</li><li><strong>Demonstrador:</strong> para o cliente sentir a fragrância antes de comprar, há o <a href=\"https://www.grupolf8.com.br/produtos/demonstrador-fluy-the-wave-20-ml/\">demonstrador de 20 ml do The Wave</a>, a R$ 30,00. Ele é destinado só à demonstração e não pode ser revendido.</li><li><strong>Maleta de demonstração:</strong> a <a href=\"https://www.grupolf8.com.br/produtos/maleta-de-demonstracao/\">maleta completa</a> reúne os demonstradores de 20 ml de toda a linha de perfumes e 60 fitas olfativas.</li><li><strong>Compra com CPF ou CNPJ</strong>, com nota fiscal, e despacho em até 3 dias úteis após a confirmação do pagamento.</li></ul>",
+    "html": "<p>O <strong>The Wave</strong> é um perfume da <a href=\"https://www.grupolf8.com.br/perfumes-fluy/\">FLUY</a> em frasco de 100 ml. No atacado do Grupo LF8, a unidade custa <strong>R$ 126,80</strong>.</p><h2>Ficha olfativa do The Wave</h2><ul><li><strong>Classificação olfativa:</strong> Aquático Amadeirado;</li><li><strong>Notas de topo:</strong> Limão Siciliano, Mandarina, Sal Marinho e Gengibre;</li><li><strong>Notas de coração:</strong> Menta Spicata e Algas Marinhas;</li><li><strong>Notas de fundo:</strong> Cedro, Âmbar, Musgo e Vetiver;</li><li><strong>Frasco:</strong> 100 ml.</li></ul><p>No site, o The Wave aparece em <a href=\"https://www.grupolf8.com.br/perfumes-masculinos1/\">perfumes masculinos no atacado</a>.</p><h2>Outros perfumes da FLUY no atacado</h2><ul><li><a href=\"https://www.grupolf8.com.br/produtos/the-rustic-100ml-fluy/\">The Rustic</a>: Amadeirado Intenso (Masculino), R$ 126,80.</li><li><a href=\"https://www.grupolf8.com.br/produtos/chocolate-intenso-100ml-fluy/\">Chocolate Intenso</a>: Cítrico Gourmand (Compartilhável), R$ 106,80.</li><li><a href=\"https://www.grupolf8.com.br/produtos/perfumes-masculinos-infinity-intense-mem-fluy-100ml/\">Infinity Intense Men</a>: Oriental Fougère (Masculino), R$ 106,80.</li><li><a href=\"https://www.grupolf8.com.br/produtos/perfume-fluy-pistacchio-intenso-100-ml/\">Pistacchio Intenso</a>: Frutal Gourmand Doce (Unissex), R$ 106,80.</li><li><a href=\"https://www.grupolf8.com.br/produtos/perfume-fluy-provoking-100-ml/\">Provoking</a>: Âmbar Especiado (Masculino), R$ 106,80.</li><li><a href=\"https://www.grupolf8.com.br/produtos/perfume-fluy-afrodisia-100-ml/\">Afrodisia</a>: Âmbar Floral (Feminino), R$ 106,80.</li></ul><h2>Material de apoio para apresentar o The Wave</h2><ul><li><a href=\"https://www.grupolf8.com.br/produtos/demonstrador-fluy-the-wave-20-ml/\">Demonstrador de 20 ml do The Wave</a>, a R$ 30,00. Produto destinado a demonstração, proibido a revenda.</li><li><a href=\"https://www.grupolf8.com.br/produtos/maleta-de-demonstracao/\">Maleta de demonstração completa</a>, a R$ 667,00: 49 demonstradores de 20 ml (toda a linha de perfumes) e 60 fitas olfativas.</li><li><a href=\"https://www.grupolf8.com.br/produtos/fita-olfativa-unidade/\">Fita olfativa</a>: R$ 0,40 a unidade.</li><li><a href=\"https://www.grupolf8.com.br/produtos/sacola-para-presente-fluy/\">Sacola para presente FLUY</a>: R$ 12,00, comporta até 3 perfumes e tem fita central para laço.</li></ul><p>Veja todos os itens em <a href=\"https://www.grupolf8.com.br/materialdeapoio/\">material de apoio</a> e o passo a passo para comprar em <a href=\"https://www.grupolf8.com.br/como-comprar/\">Como Comprar</a>.</p>",
     "antes_de": [
       "[data-store=\"related-products\"]",
       "footer[data-store=\"footer\"]"
@@ -30,29 +17,37 @@
     "itens": [
       {
         "p": "Qual o preço do The Wave no atacado?",
-        "r": "R$ 126,80 por unidade, em frasco de 100 ml. O preço de atacado aparece no site sem cadastro prévio."
+        "r": "R$ 126,80 por unidade, em frasco de 100 ml."
       },
       {
-        "p": "Qual o pedido mínimo para comprar o The Wave?",
-        "r": "R$ 2.000,00 no pedido todo, sem contar o frete. O valor soma qualquer produto do site, então dá para combinar o The Wave com outros perfumes e com material de apoio."
+        "p": "Qual o pedido mínimo no atacado?",
+        "r": "O valor mínimo de compra é de R$ 2.000,00, sem considerar o custo de frete."
       },
       {
         "p": "Existe demonstrador do The Wave?",
-        "r": "Sim. O demonstrador tem 20 ml e custa R$ 30,00. Ele é destinado à demonstração para o cliente e não pode ser revendido."
+        "r": "Sim. O demonstrador do The Wave tem 20 ml e custa R$ 30,00. Produto destinado a demonstração, proibido a revenda."
+      },
+      {
+        "p": "Qual o prazo de despacho?",
+        "r": "O pedido é embalado e despachado em até 3 dias úteis após a confirmação do pagamento (de 5 a 7 dias úteis em períodos de alta demanda, como Black Friday e Natal). Depois disso, conta o prazo do frete escolhido no carrinho."
       },
       {
         "p": "Preciso de CNPJ para comprar no atacado?",
-        "r": "Não. Você pode comprar com CPF. Se tiver CNPJ, também pode usar."
+        "r": "Não. Você pode comprar com CPF ou com CNPJ."
+      },
+      {
+        "p": "O Grupo LF8 faz troca de perfumes?",
+        "r": "Só em caso de defeito na válvula. A loja não efetua trocas de perfumes, a não ser que o perfume esteja com defeito na válvula."
       },
       {
         "p": "O Grupo LF8 tem loja física?",
-        "r": "Não. As vendas são feitas pelo site, e o atendimento é apenas por mensagem no WhatsApp."
+        "r": "Não. O Grupo LF8 não tem lojas físicas, e o atendimento é apenas por mensagem de WhatsApp, sem ligações."
       }
     ]
   },
   "cta": {
     "titulo": "Compre o The Wave no atacado",
-    "html": "<p><strong>📲 Ficou com alguma dúvida? Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+quero+comprar+o+The+Wave+no+atacado.\">(11) 91444-1880</a></strong>. Atendimento apenas por mensagem.</p>"
+    "html": "<p><strong>📲 Ficou com alguma dúvida? Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+quero+comprar+o+The+Wave+no+atacado.\">(11) 91444-1880</a></strong>. Atendimento apenas por mensagem, sem ligações.</p>"
   },
   "_nao_usar": "o nome do perfume sozinho ou com 'lab 8' / 'fluy' sem 'atacado' (varejo do lab8oficial e do fluyoficial); 'inspirado em', 'contratipo de' e qualquer marca de referência; família olfativa em título (H1/H2); perfumes no atacado e fornecedor sem o nome do produto (home); catálogo de perfumes (doc 05); seja revendedor (doc 01); direto da fábrica (doc 02); perfumes árabes no atacado (doc 03); kit para revenda (doc 04)"
 }

@@ -1,24 +1,42 @@
 {
   "_palavra_chave": "demonstrador strategy | secundária: demonstrador de perfume para revendedor (nunca 'para revenda': é proibida)",
-  "_serp": "'demonstrador de perfumes' genérico mostra estojos e mostruários vazios (Shopee, Mercado Livre). A intenção da página é a do revendedor LAB 8/FLUY que quer o tester do perfume.",
+  "_fonte": "Fatos de https://www.grupolf8.com.br/produtos/demonstrador-lab-8-strategy-20-ml-107jq/ e https://www.grupolf8.com.br/produtos/strategy-100-ml-lab-8-niche-c12o9/ (fontes/fatos.json, 2026-12-08).",
   "_pagina": "https://www.grupolf8.com.br/produtos/demonstrador-lab-8-strategy-20-ml-107jq/",
   "title": "Demonstrador Strategy LAB 8 Niche 20 ml | Grupo LF8",
-  "meta": "Demonstrador de 20 ml do Strategy (LAB 8 Niche) para o revendedor apresentar a fragrância ao cliente. R$ 30,00. Produto de demonstração, sem revenda.",
-  "topo": {
-    "h1": "Demonstrador Strategy LAB 8 Niche 20 ml"
-  },
+  "meta": "Demonstrador de 20 ml do Strategy por R$ 30,00. Produto destinado a demonstração, proibido a revenda.",
   "texto": {
-    "titulo": "Para que serve o demonstrador",
-    "html": "<p>O demonstrador do <a href=\"https://www.grupolf8.com.br/produtos/strategy-100-ml-lab-8-niche-c12o9/\">Strategy</a> tem 20 ml e serve para o cliente sentir a fragrância antes de comprar o frasco de 100 ml. Ele custa <strong>R$ 30,00</strong> e é destinado apenas à demonstração: não pode ser revendido.</p><p><strong>Família olfativa do Strategy:</strong> Amadeirado Baunilha.</p><p>O demonstrador entra no mesmo pedido dos perfumes e soma para o pedido mínimo de R$ 2.000,00. Para ter os demonstradores de toda a linha de uma vez, veja a <a href=\"https://www.grupolf8.com.br/produtos/maleta-de-demonstracao/\">maleta de demonstração completa</a>, com 49 demonstradores de 20 ml e 60 fitas olfativas, ou os outros itens de <a href=\"https://www.grupolf8.com.br/materialdeapoio/\">material de apoio</a>.</p>",
+    "titulo": "Sobre o demonstrador do Strategy",
+    "html": "<p>O demonstrador do Strategy tem 20 ml e custa <strong>R$ 30,00</strong>. Produto destinado a demonstração, proibido a revenda.</p><p>O perfume de 100 ml está em <a href=\"https://www.grupolf8.com.br/produtos/strategy-100-ml-lab-8-niche-c12o9/\">Strategy no atacado</a>, a R$ 126,80, classificação olfativa Amadeirado Baunilha (Compartilhável), com a ficha olfativa completa.</p><h2>Outros itens de demonstração</h2><ul><li><a href=\"https://www.grupolf8.com.br/produtos/maleta-de-demonstracao/\">Maleta de demonstração completa</a>, a R$ 667,00: 49 demonstradores de 20 ml (toda a linha de perfumes) e 60 fitas olfativas.</li><li><a href=\"https://www.grupolf8.com.br/produtos/maleta-de-demonstracao-avulsa-46621/\">Maleta de demonstração avulsa</a>, a R$ 180,00: vem vazia, com zíper e redes internas, e mede 20 x 24 x 11 cm.</li><li><a href=\"https://www.grupolf8.com.br/produtos/fita-olfativa-unidade/\">Fita olfativa</a>: R$ 0,40 a unidade.</li></ul><h2>Outros demonstradores da LAB 8 Niche</h2><ul><li><a href=\"https://www.grupolf8.com.br/produtos/demonstrador-lab-8-niche-effervescent-summer-20-ml-16pt5/\">Demonstrador Effervescent Summer</a>, do <a href=\"https://www.grupolf8.com.br/produtos/effervescent-summer-100-ml-lab-8-niche-otq3w/\">Effervescent Summer no atacado</a></li><li><a href=\"https://www.grupolf8.com.br/produtos/demonstrador-lab-8-niche-vision-20-ml-113gf/\">Demonstrador Vision</a>, do <a href=\"https://www.grupolf8.com.br/produtos/vision-100-ml-lab-8-niche-16fpw/\">Vision no atacado</a></li><li><a href=\"https://www.grupolf8.com.br/produtos/demonstrador-lab-8-niche-effervescent-20-ml/\">Demonstrador Effervescent</a>, do <a href=\"https://www.grupolf8.com.br/produtos/effervescent-100-ml-lab-8-niche/\">Effervescent no atacado</a></li><li><a href=\"https://www.grupolf8.com.br/produtos/demonstrador-lab-8-niche-spicy-flame-20-ml/\">Demonstrador Spicy Flame</a>, do <a href=\"https://www.grupolf8.com.br/produtos/spicy-flame-100-ml-lab-8-niche/\">Spicy Flame no atacado</a></li><li><a href=\"https://www.grupolf8.com.br/produtos/demonstrador-lab-8-niche-windstorm-20-ml/\">Demonstrador Windstorm</a>, do <a href=\"https://www.grupolf8.com.br/produtos/windstorm-100-ml-lab-8-niche/\">Windstorm no atacado</a></li><li><a href=\"https://www.grupolf8.com.br/produtos/demonstrador-lab-8-niche-ettienne-20-ml-hikyu/\">Demonstrador Étienne</a>, do <a href=\"https://www.grupolf8.com.br/produtos/ettienne-100-ml-lab-8-niche/\">Étienne no atacado</a></li></ul><p>Todos os demonstradores estão em <a href=\"https://www.grupolf8.com.br/materialdeapoio/\">material de apoio</a>.</p>",
     "recolher": false,
     "antes_de": [
       "[data-store=\"related-products\"]",
       "footer[data-store=\"footer\"]"
     ]
   },
+  "faq": {
+    "titulo": "Perguntas frequentes sobre o demonstrador",
+    "itens": [
+      {
+        "p": "Quanto custa o demonstrador do Strategy?",
+        "r": "R$ 30,00, com 20 ml."
+      },
+      {
+        "p": "Posso revender o demonstrador?",
+        "r": "Não. Produto destinado a demonstração, proibido a revenda."
+      },
+      {
+        "p": "Qual o pedido mínimo no atacado?",
+        "r": "O valor mínimo de compra é de R$ 2.000,00, sem considerar o custo de frete."
+      },
+      {
+        "p": "Preciso de CNPJ para comprar no atacado?",
+        "r": "Não. Você pode comprar com CPF ou com CNPJ."
+      }
+    ]
+  },
   "cta": {
     "titulo": "Monte seu pedido com demonstradores",
-    "html": "<p><strong>📲 Ficou com alguma dúvida? Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+quero+comprar+demonstradores+para+a+minha+revenda.\">(11) 91444-1880</a></strong>. Atendimento apenas por mensagem.</p>"
+    "html": "<p><strong>📲 Ficou com alguma dúvida? Mande uma mensagem no WhatsApp: <a href=\"https://wa.me/5511914441880?text=Ol%C3%A1!+Vim+pelo+site+e+quero+comprar+demonstradores+para+a+minha+revenda.\">(11) 91444-1880</a></strong>. Atendimento apenas por mensagem, sem ligações.</p>"
   },
   "_nao_usar": "demonstrador 'para revenda' (é proibida a revenda); o nome do perfume sozinho ou com 'lab 8' / 'fluy' sem 'atacado' (varejo do lab8oficial e do fluyoficial); 'inspirado em', 'contratipo de' e qualquer marca de referência; família olfativa em título (H1/H2); perfumes no atacado e fornecedor sem o nome do produto (home); catálogo de perfumes (doc 05); seja revendedor (doc 01); direto da fábrica (doc 02); perfumes árabes no atacado (doc 03); kit para revenda (doc 04)"
 }
